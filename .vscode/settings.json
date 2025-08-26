@@ -1,0 +1,30 @@
+{
+    "i18n-ally.localesPaths": ["src/locale"],
+    "eslint.useFlatConfig": true,
+    "eslint.validate": [
+        "javascript",
+        "javascriptreact",
+        "typescript",
+        "typescriptreact"
+    ],
+    "eslint.probe": ["**/*.{js,jsx,ts,tsx}"],
+    "eslint.workingDirectories": [
+        { "directory": ".", "changeProcessCWD": true }
+    ],
+    "i18n-ally.enabledParsers": ["js", "ts", "json"],
+    "i18n-ally.enabledFrameworks": ["react-i18next"],
+    "i18n-ally.keystyle": "nested",
+    "files.exclude": {
+        "package/database/dbschema/migrations": true
+    },
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "cSpell.words": [
+        "booksource",
+        "Customizer",
+        "readlist",
+        "Topbar",
+        "vite",
+        "wouter"
+    ]
+}
